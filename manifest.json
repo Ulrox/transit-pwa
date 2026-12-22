@@ -1,15 +1,15 @@
 {
-  "name": "交通速搜 - 火車與公車客運即時查詢",
-  "short_name": "交通速搜",
-  "description": "即時火車時刻、通勤客運與公車站牌動態查詢",
+  "name": "火車速搜 - 台鐵即時時刻表查詢",
+  "short_name": "火車速搜",
+  "description": "全台台鐵各縣市車站即時時刻表、誤點動態、沿途停靠站與票價查詢",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#1e3a8a",
-  "theme_color": "#1e3a8a",
+  "background_color": "#0f2454",
+  "theme_color": "#0f2454",
   "orientation": "portrait",
   "icons": [
     {
-      "src": "logo.jpg",
+      "src": "logo.jpg?v=2",
       "sizes": "512x512",
       "type": "image/jpeg",
       "purpose": "any maskable"
